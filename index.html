@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elite Auto Repair</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #111;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 56px;
+    }
+
+    header p {
+      font-size: 20px;
+      margin: 12px 0 24px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 24px;
+      background: red;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 50px 20px;
+    }
+
+    h2 {
+      font-size: 32px;
+      margin-bottom: 24px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: white;
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+      min-height: 90px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      text-align: center;
+    }
+
+    .contact-box {
+      background: white;
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 38px;
+      }
+
+      header p {
+        font-size: 16px;
+      }
+
+      h2 {
+        font-size: 26px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Elite Auto Repair</h1>
+    <p>Fast, honest, and reliable mechanic services</p>
+    <a class="btn" href="tel:+19255551234">Call Now</a>
+  </header>
+
+  <section>
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">Oil Change</div>
+      <div class="card">Brake Repair</div>
+      <div class="card">Engine Diagnostics</div>
+      <div class="card">Tire Service</div>
+      <div class="card">Battery Replacement</div>
+      <div class="card">Transmission Repair</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Customer Reviews</h2>
+    <div class="contact-box">
+      <p><strong>“Fast service and honest prices.”</strong> — John D.</p>
+      <p><strong>“Best mechanic shop I’ve used in Concord.”</strong> — Maria S.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Book an Appointment</h2>
+    <div class="contact-box">
+      <p>Need service today? Call us now or book your appointment.</p>
+      <a class="btn" href="tel:+19255551234">Book Now</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why Choose Us</h2>
+    <p>Certified mechanics, fair pricing, and quality work you can trust.</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <div class="contact-box">
+      <p><strong>Phone:</strong> (925) 555-1234</p>
+      <p><strong>Address:</strong> 123 Main Street, Concord, CA</p>
+      <p><strong>Hours:</strong> Mon–Sat, 8 AM – 6 PM</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Elite Auto Repair</p>
+  </footer>
+
+</body>
+</html>
